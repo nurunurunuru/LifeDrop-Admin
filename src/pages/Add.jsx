@@ -142,7 +142,7 @@ const Add = ({token}) => {
         <input onChange={()=> setPopular(prev => !prev)} type="checkbox" checked={popular} id='popular'/>
         <label htmlFor="popular" className='cursor-pointer'>Add Nagetive Blood Donor</label>
       </div>
-      <button type='submit' className='btn-dark mt-3 max-w-44 sm:w-full'>Add Donor</button>
+      <button type='submit' className='btn-dark mt-3 max-w-44 sm:w-full'>Add-Donor</button>
       </div>  
     </form>
   )
